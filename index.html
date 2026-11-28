@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdul Jaleel and Erica's Marriage Reception</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Roboto+Condensed:wght@300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero__bg hero__bg--clean" aria-hidden="true"></div>
+  <div class="hero__bg hero__bg--rest" aria-hidden="true"></div>
+  <div class="hero__stage">
+    <div class="env env--rear" aria-hidden="true">
+      <div class="env__back"></div>
+      <div class="env__liner"></div>
+    </div>
+    <div class="env env--front" aria-hidden="true">
+      <div class="env__pocket"></div>
+      <div class="env__flap"></div>
+    </div>
+    <img class="hero__card" src="assets/card.jpg" width="458" height="641"
+         alt="Invitation: Together with their families, Abdul Jaleel Khan and Erica La Mar request your presence at the reception dinner and celebration of their marriage. Sunday, January 10th, 2027 at six o'clock in the evening. Bash, Carmel, Indiana.">
+    <button class="hero__play" type="button" aria-label="Replay card animation">
+      <svg width="14" height="17" viewBox="0 0 14 17" aria-hidden="true"><path d="M1.5 1.6v13.8L12.4 8.5z" fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="main">
+  <section class="panel panel--event">
+    <h1 class="event-title">
+      <img src="assets/title.png" width="870" height="147" alt="Abdul Jaleel and Erica's Marriage Reception">
+    </h1>
+
+    <div class="rsvp">
+      <button class="btn" type="button" data-rsvp="yes">Will attend</button>
+      <button class="btn" type="button" data-rsvp="no">Will not attend</button>
+    </div>
+
+    <div class="details">
+      <div class="details__col details__col--left">
+        <div class="line"><span>Hosted by</span></div>
+        <div class="line"><span>Family of Khan and La Mar</span></div>
+      </div>
+      <img class="details__date" src="assets/date.png" width="330" height="230"
+           alt="Sunday, January 10, 2027, 6:00PM EST">
+      <div class="details__col details__col--right">
+        <div class="line"><span>Location</span></div>
+        <a class="map-link" href="https://maps.google.com/?q=Bash,+1235+Keystone+Wy,+Carmel,+IN+46032" target="_blank" rel="noopener">
+          <div class="line"><span class="u">Bash</span></div>
+          <div class="line"><span class="u">1235 Keystone Wy</span></div>
+          <div class="line"><span class="u">Carmel, IN 46032</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel panel--venue">
+    <h2 class="venue-title">
+      <img src="assets/venue-heading.png" width="390" height="56" alt="Venue Information">
+    </h2>
+    <img class="venue-photo" src="assets/venue.jpg" width="785" height="392" alt="Bash event center exterior">
+
+    <a class="map-link venue-address" href="https://maps.google.com/?q=Bash,+1235+Keystone+Wy,+Carmel,+IN+46032" target="_blank" rel="noopener">
+      <div class="line"><span class="u">Bash</span></div>
+      <div class="line"><span class="u">1235 Keystone Wy</span></div>
+      <div class="line"><span class="u">Carmel, IN 46032</span></div>
+    </a>
+
+    <p class="copy copy--intro">We are so happy to announce our reception dinner will be hosted at Bash event center in Carmel!</p>
+
+    <h3 class="label label--arriving">Arriving</h3>
+    <p class="copy">Please note that in accordance to Islamic guidelines, this wedding will be gender seperated.<br>Upon arrival, simply follow the signage directing you to the appropriate entrance to the venue.</p>
+
+    <h3 class="label label--dinner">Dinner</h3>
+    <p class="copy">Dinner will begin at 6:30pm<br>Unlimited coffee, chai, and matcha will be available from dinner to 8:30pm!</p>
+  </section>
+
+  <footer class="footer"></footer>
+</main>
+
+<div class="modal" id="rsvp-modal" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="rsvp-heading">
+    <button class="modal__close" type="button" aria-label="Close" data-close>&times;</button>
+    <form class="rsvp-form" id="rsvp-form">
+      <h2 id="rsvp-heading" class="modal__title">RSVP</h2>
+      <p class="modal__status" id="rsvp-status"></p>
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label class="guests-field">Number of guests<input name="guests" type="number" min="1" max="10" value="1"></label>
+      <label>Note (optional)<textarea name="note" rows="3"></textarea></label>
+      <input type="hidden" name="attending">
+      <button class="btn btn--solid" type="submit">Send RSVP</button>
+    </form>
+    <div class="rsvp-thanks" hidden>
+      <h2 class="modal__title">Thank you!</h2>
+      <p id="rsvp-thanks-msg"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
